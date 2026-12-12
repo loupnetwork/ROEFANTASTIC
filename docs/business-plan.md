@@ -1,4 +1,4 @@
-# Fantastic — Plano de sustentabilidade / Sustainability plan
+# ROEFANTASTIC — Plano de sustentabilidade / Sustainability plan
 
 [Português](#português) · [English](#english) · [Projeto](../README.md) · [Contatos](legal-contacts.md)
 
@@ -8,7 +8,7 @@
 
 ### Visão
 
-Construir um caminho sustentável para a revitalização de Ring of Elysium, buscando cooperação com a Tencent e os demais titulares. O primeiro e-mail à Tencent foi enviado em **10 de dezembro de 2026**, conforme informado pela organização do Fantastic. Não há parceria ou licença confirmada.
+Construir um caminho sustentável para a revitalização de Ring of Elysium, buscando cooperação com a Tencent e os demais titulares. O primeiro e-mail à Tencent foi enviado em **10 de dezembro de 2026**, conforme informado pela organização do ROEFANTASTIC. Não há parceria ou licença confirmada.
 
 ### Modelos a avaliar
 
@@ -38,7 +38,7 @@ Licenciamento, acesso aos recursos necessários, demanda e custos permanecem inc
 
 ### Referência
 
-Estrutura temática inspirada no [plano comunitário indicado](https://github.com/general-rj45/roe-revival-initiative/blob/main/docs/business-plan.md). Números, propostas e condições daquele projeto não são compromissos do Fantastic.
+Estrutura temática inspirada no [plano comunitário indicado](https://github.com/general-rj45/roe-revival-initiative/blob/main/docs/business-plan.md). Números, propostas e condições daquele projeto não são compromissos do ROEFANTASTIC.
 
 ## English
 
@@ -46,7 +46,7 @@ Estrutura temática inspirada no [plano comunitário indicado](https://github.co
 
 ### Vision
 
-Build a sustainable path toward reviving Ring of Elysium through cooperation with Tencent and other rights holders. The first email to Tencent was sent on **December 10, 2026**, as reported by Fantastic's organizers. No partnership or license is confirmed.
+Build a sustainable path toward reviving Ring of Elysium through cooperation with Tencent and other rights holders. The first email to Tencent was sent on **December 10, 2026**, as reported by ROEFANTASTIC's organizers. No partnership or license is confirmed.
 
 ### Models to assess
 
@@ -76,4 +76,4 @@ Licensing, access to necessary resources, demand and costs remain uncertain. The
 
 ### Reference
 
-Thematic structure inspired by the [suggested community plan](https://github.com/general-rj45/roe-revival-initiative/blob/main/docs/business-plan.md). Its figures, proposals and terms are not commitments by Fantastic.
+Thematic structure inspired by the [suggested community plan](https://github.com/general-rj45/roe-revival-initiative/blob/main/docs/business-plan.md). Its figures, proposals and terms are not commitments by ROEFANTASTIC.
