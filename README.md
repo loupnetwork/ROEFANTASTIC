@@ -28,7 +28,7 @@ Acreditamos que:
 
 | Área | Situação | Objetivo |
 |------|----------|----------|
-| Cooperação oficial | Objetivo do projeto | Preparar uma proposta e buscar os canais adequados de diálogo e licenciamento. |
+| Contato com a Tencent | Contato realizado em dezembro de 2026 | Entramos em contato com a Tencent para apresentar a iniciativa e buscar diálogo sobre uma possível cooperação. Nenhuma parceria ou licença está confirmada. |
 | Pesquisa e documentação | Em desenvolvimento | Organizar conhecimento técnico e preservar a história do jogo. |
 | Plataforma Fantastic | Em desenvolvimento | Evoluir o site, o launcher e a integração das contas da comunidade. |
 | Comunidade | Aberta à participação | Reunir antigos jogadores, desenvolvedores, tradutores e apoiadores. |
@@ -97,7 +97,7 @@ We believe that:
 
 | Area | Status | Goal |
 |------|--------|------|
-| Official cooperation | Project goal | Prepare a proposal and identify appropriate business and licensing channels. |
+| Tencent outreach | Contact made in December 2026 | We contacted Tencent to introduce the initiative and seek dialogue about potential cooperation. No partnership or license has been confirmed. |
 | Research and documentation | In development | Organize technical knowledge and preserve the game's history. |
 | Fantastic platform | In development | Improve the website, launcher and community account integration. |
 | Community | Open to contributors | Bring former players, developers, translators and supporters together. |
