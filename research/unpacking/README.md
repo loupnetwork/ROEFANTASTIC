@@ -6,7 +6,7 @@
 
 ### Objetivo
 
-Documentar os contêineres de ativos .sfc e .vfs de Ring of Elysium para preservação e pesquisa. Esta página organiza referências comunitárias; as observações abaixo ainda precisam de reprodução documentada pelo Fantastic.
+Documentar os contêineres de ativos .sfc e .vfs de Ring of Elysium para preservação e pesquisa. Esta página organiza referências comunitárias; as observações abaixo ainda precisam de reprodução documentada pelo ROEFANTASTIC.
 
 ### Ferramentas e scripts citados
 
@@ -42,7 +42,7 @@ Contribua com resultados reproduzíveis pelas Issues. Use somente materiais que 
 
 ### Purpose
 
-Document Ring of Elysium .sfc and .vfs asset containers for preservation and research. This page organizes community references; the observations below still require documented reproduction by Fantastic.
+Document Ring of Elysium .sfc and .vfs asset containers for preservation and research. This page organizes community references; the observations below still require documented reproduction by ROEFANTASTIC.
 
 ### Referenced tools and scripts
 
