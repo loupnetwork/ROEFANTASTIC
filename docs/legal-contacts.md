@@ -1,4 +1,4 @@
-# Fantastic — Contatos e comunicações / Contacts and communications
+# ROEFANTASTIC — Contatos e comunicações / Contacts and communications
 
 [Português](#português) · [English](#english) · [Projeto](../README.md) · [Plano](business-plan.md)
 
@@ -8,9 +8,9 @@
 
 | Data | Destinatário | Ação | Situação confirmada |
 |------|--------------|------|---------------------|
-| 10/12/2026 | Tencent | Envio do primeiro e-mail de apresentação e contato sobre a iniciativa Fantastic. | Envio informado pela organização do projeto. Resposta, negociação, parceria e licença não foram confirmadas para este registro. |
+| 10/12/2026 | Tencent | Envio do primeiro e-mail de apresentação e contato sobre a iniciativa ROEFANTASTIC. | Envio informado pela organização do projeto. Resposta, negociação, parceria e licença não foram confirmadas para este registro. |
 
-A data foi informada pela organização do Fantastic. Este registro não apresenta confirmação independente de entrega ou leitura. Departamento, endereço destinatário e conteúdo integral não foram publicados aqui.
+A data foi informada pela organização do ROEFANTASTIC. Este registro não apresenta confirmação independente de entrega ou leitura. Departamento, endereço destinatário e conteúdo integral não foram publicados aqui.
 
 ### Continuidade
 
@@ -21,13 +21,13 @@ A data foi informada pela organização do Fantastic. Este registro não apresen
 
 Nenhum contato adicional foi realizado automaticamente para criar esta página. O registro não indica autorização para operar, distribuir arquivos ou usar marcas de terceiros.
 
-### Contato do Fantastic
+### Contato do ROEFANTASTIC
 
 **suporte@roefantastic.com** · [roefantastic.com](https://roefantastic.com)
 
 ### Referência
 
-Organização inspirada no [registro comunitário indicado](https://github.com/general-rj45/roe-revival-initiative/blob/main/docs/legal-contacts.md). Datas, destinatários e comunicações daquele projeto não correspondem ao histórico do Fantastic.
+Organização inspirada no [registro comunitário indicado](https://github.com/general-rj45/roe-revival-initiative/blob/main/docs/legal-contacts.md). Datas, destinatários e comunicações daquele projeto não correspondem ao histórico do ROEFANTASTIC.
 
 ## English
 
@@ -35,9 +35,9 @@ Organização inspirada no [registro comunitário indicado](https://github.com/g
 
 | Date | Recipient | Action | Confirmed status |
 |------|-----------|--------|------------------|
-| December 10, 2026 | Tencent | First introductory email concerning the Fantastic initiative. | Sending reported by the project organizers. A response, negotiation, partnership or license has not been confirmed for this log. |
+| December 10, 2026 | Tencent | First introductory email concerning the ROEFANTASTIC initiative. | Sending reported by the project organizers. A response, negotiation, partnership or license has not been confirmed for this log. |
 
-The date was provided by Fantastic's organizers. This log does not independently confirm delivery or reading. The department, recipient address and full message have not been published here.
+The date was provided by ROEFANTASTIC's organizers. This log does not independently confirm delivery or reading. The department, recipient address and full message have not been published here.
 
 ### Follow-up
 
@@ -48,10 +48,10 @@ The date was provided by Fantastic's organizers. This log does not independently
 
 No additional outreach was automatically performed to create this page. This log does not indicate permission to operate, distribute files or use third-party trademarks.
 
-### Fantastic contact
+### ROEFANTASTIC contact
 
 **suporte@roefantastic.com** · [roefantastic.com](https://roefantastic.com)
 
 ### Reference
 
-Organization inspired by the [suggested community log](https://github.com/general-rj45/roe-revival-initiative/blob/main/docs/legal-contacts.md). Its dates, recipients and communications are not Fantastic's contact history.
+Organization inspired by the [suggested community log](https://github.com/general-rj45/roe-revival-initiative/blob/main/docs/legal-contacts.md). Its dates, recipients and communications are not ROEFANTASTIC's contact history.
