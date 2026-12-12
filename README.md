@@ -24,6 +24,22 @@ Acreditamos que:
 
 **Não anunciamos parceria, licença ou autorização da Tencent.** Qualquer avanço nessa direção será comunicado apenas após confirmação.
 
+### 🌐 Nosso site
+
+O **[roefantastic.com](https://roefantastic.com/pt)** é o portal público do Fantastic. Ele reúne a apresentação do projeto, informações sobre Ring of Elysium, cadastro de conta e acesso ao launcher.
+
+| Página | O que você encontra |
+|--------|--------------------|
+| [Sobre o projeto](https://roefantastic.com/pt/about) | Contexto da iniciativa e sua proposta para a comunidade. |
+| [Criar conta](https://roefantastic.com/pt/register) | Cadastro com confirmação por código enviado ao e-mail. |
+| [Minha conta](https://roefantastic.com/pt/account) | Acesso aos dados da conta e ao personagem vinculado, quando criado. Requer login. |
+| [Download](https://roefantastic.com/pt/download) | Launcher para Windows e orientações de instalação. |
+| [Passe da temporada](https://roefantastic.com/pt/season-pass) | Apresentação da coleção histórica; a página não concede recompensas nem confirma disponibilidade no servidor. |
+
+A conta do site utiliza o serviço central compartilhado com o launcher. O personagem é criado dentro do jogo; contas sem personagem recebem instruções para começar. O instalador do launcher não inclui o jogo completo: é necessária uma instalação compatível obtida legitimamente.
+
+O portal está em desenvolvimento. Recursos e disponibilidade podem mudar conforme os testes. Para suporte, escreva para **suporte@roefantastic.com**.
+
 ### 📌 Foco atual
 
 | Área | Situação | Objetivo |
@@ -94,6 +110,22 @@ We believe that:
 - Official cooperation can benefit both rights holders and players.
 
 **We are not announcing a Tencent partnership, license or authorization.** Any progress will be communicated only after it has been confirmed.
+
+### 🌐 Our website
+
+**[roefantastic.com](https://roefantastic.com/en)** is Fantastic's public portal. It brings together the project introduction, Ring of Elysium information, account registration and launcher access.
+
+| Page | What you will find |
+|------|--------------------|
+| [About the project](https://roefantastic.com/en/about) | Background and the initiative's community goals. |
+| [Create an account](https://roefantastic.com/en/register) | Registration with an email verification code. |
+| [My account](https://roefantastic.com/en/account) | Account details and the linked character, once created. Sign-in required. |
+| [Download](https://roefantastic.com/en/download) | Windows launcher and setup guidance. |
+| [Season pass](https://roefantastic.com/en/season-pass) | Historical collection showcase; the page does not grant rewards or confirm server availability. |
+
+Website accounts use the central account service shared with the launcher. Characters are created inside the game; accounts without characters receive getting-started guidance. The launcher installer does not include the complete game: a compatible, legitimately obtained installation is required.
+
+The portal is in development. Features and availability may change during testing. For support, contact **suporte@roefantastic.com**.
 
 ### 📌 Current focus
 
