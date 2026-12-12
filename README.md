@@ -1,4 +1,4 @@
-# Fantastic · Ring of Elysium Revival Initiative
+# ROEFANTASTIC · Ring of Elysium Revival Initiative
 
 **[Português](#português) · [English](#english)**
 
@@ -12,7 +12,7 @@
 
 ### 🎯 Missão
 
-O **Fantastic** é uma iniciativa brasileira dedicada à preservação da memória de **Ring of Elysium** e à construção de um caminho responsável para sua revitalização.
+O **ROEFANTASTIC** é uma iniciativa brasileira dedicada à preservação da memória de **Ring of Elysium** e à construção de um caminho responsável para sua revitalização.
 
 Queremos reunir jogadores, desenvolvedores e colaboradores para documentar o jogo, desenvolver recursos da comunidade e buscar diálogo com a Tencent e os demais titulares dos direitos sobre possibilidades de cooperação, licenciamento e operação autorizada.
 
@@ -26,7 +26,7 @@ Acreditamos que:
 
 ### 🌐 Nosso site
 
-O **[roefantastic.com](https://roefantastic.com/pt)** é o portal público do Fantastic. Ele reúne a apresentação do projeto, informações sobre Ring of Elysium, cadastro de conta e acesso ao launcher.
+O **[roefantastic.com](https://roefantastic.com/pt)** é o portal público do ROEFANTASTIC. Ele reúne a apresentação do projeto, informações sobre Ring of Elysium, cadastro de conta e acesso ao launcher.
 
 | Página | O que você encontra |
 |--------|--------------------|
@@ -46,7 +46,7 @@ O portal está em desenvolvimento. Recursos e disponibilidade podem mudar confor
 |------|----------|----------|
 | Contato com a Tencent | Primeiro e-mail enviado em 10/12/2026 | Entramos em contato com a Tencent para apresentar a iniciativa e buscar diálogo sobre uma possível cooperação. Nenhuma parceria ou licença está confirmada. |
 | Pesquisa e documentação | Em desenvolvimento | Organizar conhecimento técnico e preservar a história do jogo. |
-| Plataforma Fantastic | Em desenvolvimento | Evoluir o site, o launcher e a integração das contas da comunidade. |
+| Plataforma ROEFANTASTIC | Em desenvolvimento | Evoluir o site, o launcher e a integração das contas da comunidade. |
 | Comunidade | Aberta à participação | Reunir antigos jogadores, desenvolvedores, tradutores e apoiadores. |
 | Sustentabilidade | Em estudo | Avaliar custos de infraestrutura e modelos compatíveis com eventuais autorizações. |
 
@@ -61,7 +61,7 @@ O portal está em desenvolvimento. Recursos e disponibilidade podem mudar confor
 **2. Preservação e desenvolvimento comunitário**
 
 - Documentar a experiência, a história e os aspectos técnicos do jogo.
-- Compartilhar atualizações públicas verificáveis sobre o Fantastic.
+- Compartilhar atualizações públicas verificáveis sobre o ROEFANTASTIC.
 - Organizar contribuições, traduções, relatos e ferramentas próprias que possam ser publicadas.
 
 Este repositório é a **apresentação pública do projeto**. Ele não contém o código completo da infraestrutura, arquivos proprietários do jogo, credenciais, dados de jogadores ou recursos internos de produção. O trabalho técnico não representa autorização para operar ou distribuir conteúdo de terceiros.
@@ -89,7 +89,7 @@ Não publique senhas, tokens, dados pessoais, arquivos do cliente ou outros mate
 
 ### Direitos e transparência
 
-Fantastic é um projeto independente da comunidade, sem afiliação, apoio ou endosso anunciado da Tencent, Aurora Studio, Garena ou demais titulares de Ring of Elysium. Marcas e materiais do jogo pertencem aos respectivos titulares. A publicação deste repositório não concede direitos sobre o jogo ou seus arquivos.
+ROEFANTASTIC é um projeto independente da comunidade, sem afiliação, apoio ou endosso anunciado da Tencent, Aurora Studio, Garena ou demais titulares de Ring of Elysium. Marcas e materiais do jogo pertencem aos respectivos titulares. A publicação deste repositório não concede direitos sobre o jogo ou seus arquivos.
 
 ---
 
@@ -99,7 +99,7 @@ Fantastic é um projeto independente da comunidade, sem afiliação, apoio ou en
 
 ### 🎯 Mission
 
-**Fantastic** is a Brazilian initiative dedicated to preserving the memory of **Ring of Elysium** and building a responsible path toward its revival.
+**ROEFANTASTIC** is a Brazilian initiative dedicated to preserving the memory of **Ring of Elysium** and building a responsible path toward its revival.
 
 We aim to bring players, developers and contributors together to document the game, develop community resources and pursue dialogue with Tencent and other rights holders about cooperation, licensing and authorized operation.
 
@@ -113,7 +113,7 @@ We believe that:
 
 ### 🌐 Our website
 
-**[roefantastic.com](https://roefantastic.com/en)** is Fantastic's public portal. It brings together the project introduction, Ring of Elysium information, account registration and launcher access.
+**[roefantastic.com](https://roefantastic.com/en)** is ROEFANTASTIC's public portal. It brings together the project introduction, Ring of Elysium information, account registration and launcher access.
 
 | Page | What you will find |
 |------|--------------------|
@@ -133,7 +133,7 @@ The portal is in development. Features and availability may change during testin
 |------|--------|------|
 | Tencent outreach | First email sent on December 10, 2026 | We contacted Tencent to introduce the initiative and seek dialogue about potential cooperation. No partnership or license has been confirmed. |
 | Research and documentation | In development | Organize technical knowledge and preserve the game's history. |
-| Fantastic platform | In development | Improve the website, launcher and community account integration. |
+| ROEFANTASTIC platform | In development | Improve the website, launcher and community account integration. |
 | Community | Open to contributors | Bring former players, developers, translators and supporters together. |
 | Sustainability | Under evaluation | Assess infrastructure costs and models compatible with any future permissions. |
 
@@ -148,7 +148,7 @@ The portal is in development. Features and availability may change during testin
 **2. Preservation and community development**
 
 - Document the experience, history and technical aspects of the game.
-- Share verifiable public updates about Fantastic.
+- Share verifiable public updates about ROEFANTASTIC.
 - Organize contributions, translations, player reports and original tools suitable for publication.
 
 This repository is the **public introduction to the project**. It does not contain the complete infrastructure source, proprietary game files, credentials, player data or internal production resources. Technical work does not constitute permission to operate or distribute third-party content.
@@ -176,4 +176,4 @@ Do not post passwords, tokens, personal data, game client files or other materia
 
 ### Rights and transparency
 
-Fantastic is an independent community project with no announced affiliation, support or endorsement from Tencent, Aurora Studio, Garena or other Ring of Elysium rights holders. Game trademarks and materials belong to their respective owners. Publishing this repository does not grant rights to the game or its files.
+ROEFANTASTIC is an independent community project with no announced affiliation, support or endorsement from Tencent, Aurora Studio, Garena or other Ring of Elysium rights holders. Game trademarks and materials belong to their respective owners. Publishing this repository does not grant rights to the game or its files.
