@@ -83,7 +83,7 @@ Este repositório é a **apresentação pública do projeto**. Ele não contém 
 
 ### 💬 Como participar
 
-Use as [Issues](https://github.com/loupnetwork/ring-of-elysium-revival/issues) para sugestões, lembranças do jogo e propostas de contribuição. Para contato institucional, use **suporte@roefantastic.com**.
+Use as [Issues](https://github.com/loupnetwork/ROEFANTASTIC/issues) para sugestões, lembranças do jogo e propostas de contribuição. Para contato institucional, use **suporte@roefantastic.com**.
 
 Não publique senhas, tokens, dados pessoais, arquivos do cliente ou outros materiais que você não tenha autorização para compartilhar.
 
@@ -170,7 +170,7 @@ This repository is the **public introduction to the project**. It does not conta
 
 ### 💬 Get involved
 
-Use [Issues](https://github.com/loupnetwork/ring-of-elysium-revival/issues) for suggestions, game memories and contribution proposals. For institutional enquiries, contact **suporte@roefantastic.com**.
+Use [Issues](https://github.com/loupnetwork/ROEFANTASTIC/issues) for suggestions, game memories and contribution proposals. For institutional enquiries, contact **suporte@roefantastic.com**.
 
 Do not post passwords, tokens, personal data, game client files or other material you are not authorized to share.
 
