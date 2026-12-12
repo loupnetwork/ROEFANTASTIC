@@ -28,7 +28,7 @@ Acreditamos que:
 
 | Área | Situação | Objetivo |
 |------|----------|----------|
-| Contato com a Tencent | Contato realizado em dezembro de 2026 | Entramos em contato com a Tencent para apresentar a iniciativa e buscar diálogo sobre uma possível cooperação. Nenhuma parceria ou licença está confirmada. |
+| Contato com a Tencent | Primeiro e-mail enviado em 10/12/2026 | Entramos em contato com a Tencent para apresentar a iniciativa e buscar diálogo sobre uma possível cooperação. Nenhuma parceria ou licença está confirmada. |
 | Pesquisa e documentação | Em desenvolvimento | Organizar conhecimento técnico e preservar a história do jogo. |
 | Plataforma Fantastic | Em desenvolvimento | Evoluir o site, o launcher e a integração das contas da comunidade. |
 | Comunidade | Aberta à participação | Reunir antigos jogadores, desenvolvedores, tradutores e apoiadores. |
@@ -61,7 +61,9 @@ Este repositório é a **apresentação pública do projeto**. Ele não contém 
 ### 📂 Estrutura do repositório
 
 - **README.md** — missão, situação atual, roteiro e contato em português e inglês.
-- A documentação adicional será organizada conforme for revisada e disponibilizada.
+- [docs/business-plan.md](docs/business-plan.md) — plano de sustentabilidade.
+- [docs/legal-contacts.md](docs/legal-contacts.md) — histórico de contatos.
+- [research/unpacking/README.md](research/unpacking/README.md) — pesquisa de contêineres de ativos.
 
 ### 💬 Como participar
 
@@ -97,7 +99,7 @@ We believe that:
 
 | Area | Status | Goal |
 |------|--------|------|
-| Tencent outreach | Contact made in December 2026 | We contacted Tencent to introduce the initiative and seek dialogue about potential cooperation. No partnership or license has been confirmed. |
+| Tencent outreach | First email sent on December 10, 2026 | We contacted Tencent to introduce the initiative and seek dialogue about potential cooperation. No partnership or license has been confirmed. |
 | Research and documentation | In development | Organize technical knowledge and preserve the game's history. |
 | Fantastic platform | In development | Improve the website, launcher and community account integration. |
 | Community | Open to contributors | Bring former players, developers, translators and supporters together. |
@@ -130,7 +132,9 @@ This repository is the **public introduction to the project**. It does not conta
 ### 📂 Repository structure
 
 - **README.md** — mission, current status, roadmap and contact information in Portuguese and English.
-- Additional documentation will be organized as it is reviewed and made available.
+- [docs/business-plan.md](docs/business-plan.md) — sustainability plan.
+- [docs/legal-contacts.md](docs/legal-contacts.md) — communication log.
+- [research/unpacking/README.md](research/unpacking/README.md) — asset container research.
 
 ### 💬 Get involved
 
